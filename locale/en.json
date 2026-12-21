@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "More reply status",
+    "description": "Shows one compact line under every completed turn, including automatic wake and context-injection turns: the model IDs used, time to the first output token, and output speed (TPS). Metrics are derived from the session log without extra model calls. TPS uses provider-reported output tokens across the turn's timed assistant replies, excludes tool waits, and stays unavailable if any such reply lacks usage."
+  }
+}
