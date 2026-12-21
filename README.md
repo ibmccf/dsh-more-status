@@ -20,4 +20,8 @@
 - 当前要求 DSH `^0.3.0-rc.4`；由 Host 的 `sessionProjections` 单元和 Web Client 的 `conversation.chat.turnTail` 插槽组成。
 - 本插件没有独立设置项，可在“插件”页的已安装插件列表中启用或停用。
 
+## License
+
+[MIT](LICENSE)
+
 [![](https://img.shields.io/badge/powered_by-dsh-4D6BFE?style=flat-square&logo=deepseek&logoColor=white)](https://github.com/deepseek-ai/deepseek-harness)

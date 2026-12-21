@@ -10,6 +10,7 @@ const manifest = JSON.parse(readFileSync(path.join(root, 'package.json'), 'utf8'
 test('manifest declares the bundle, client module, locales, and icon', () => {
   assert.equal(manifest.name, 'dsh-more-status')
   assert.equal(manifest.type, 'module')
+  assert.equal(manifest.license, 'MIT')
   assert.equal(manifest.exports['.'], './index.js')
   assert.equal(manifest.exports['./client'], './client.js')
   assert.equal(manifest.dsh.bundle.patch, './cordis.patch.yml')
@@ -25,6 +26,7 @@ test('manifest declares the bundle, client module, locales, and icon', () => {
     'locale/en.json',
     'locale/zh.json',
     'README.md',
+    'LICENSE',
   ]) {
     assert.ok(existsSync(path.join(root, relative)), `missing ${relative}`)
   }

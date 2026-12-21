@@ -3,6 +3,7 @@
   "version": "1.0.0",
   "private": true,
   "type": "module",
+  "license": "MIT",
   "description": "Shows the model, first-token latency, and TPS once per completed turn.",
   "icon": "icon.svg",
   "homepage": "https://github.com/ibmccf/dsh-more-status#readme",
@@ -27,6 +28,7 @@
     "cordis.patch.yml",
     "locale/*.json",
     "README.md",
+    "LICENSE",
     "icon.svg"
   ],
   "engines": {
