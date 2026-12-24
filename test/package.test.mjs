@@ -15,7 +15,7 @@ test('manifest declares the bundle, client module, locales, and icon', () => {
   assert.equal(manifest.exports['./client'], './client.js')
   assert.equal(manifest.dsh.bundle.patch, './cordis.patch.yml')
   assert.equal(manifest.dsh.client.platform, 'web')
-  assert.equal(manifest.engines.dsh, '^0.3.0-rc.4')
+  assert.equal(manifest.engines.dsh, '^0.3.0-rc.4 || ^0.4.0-alpha.1')
 
   for (const relative of [
     manifest.exports['.'],
